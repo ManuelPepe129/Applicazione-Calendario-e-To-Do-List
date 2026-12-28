@@ -20,3 +20,7 @@ la condivisione del singolo calendario/task list tra più utenti.
 Mariagrazia Paladino
 Manuel Pepe
 Adriana Provenzano
+
+## Schermate
+
+![Calendario ed elenco di eventi e to-do](docs/images/calendar.gif)
